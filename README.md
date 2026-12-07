@@ -1,4 +1,8 @@
-<h1>how do i even talk about myself</h1>
-I'm ewph/eggwithpants, formally known as Alex.
+<h1 align="center">how do i even talk about myself</h1>
+<p align="center">I'm ewph/eggwithpants, formally known as Alex.</p>
 
-I'll edit this more later, I'm too lazy to do this right now.
+<p align="center">
+    <img src="https://github-stats-extended.vercel.app/api?username=eggwithpants&show_icons=true&theme=transparent"/>
+</p>
+
+such a great and diverse profile
